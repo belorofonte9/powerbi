@@ -1,0 +1,40 @@
+name: Actualizar Datos Cripto
+
+on:
+  schedule:
+    # Se ejecuta todos los días a las 12:00 UTC (6:00 AM hora Ciudad de México)
+    - cron: '0 12 * * *'
+  # Este botón te permite ejecutarlo manualmente cuando quieras
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  ejecutar-python:
+    runs-on: ubuntu-latest
+
+    steps:
+      - name: 1. Descargar el código del repositorio
+        uses: actions/checkout@v4
+
+      - name: 2. Instalar Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+
+      - name: 3. Instalar librerías necesarias
+        run: pip install requests pandas
+
+      - name: 4. Ejecutar nuestro robot recolector
+        env:
+          COINGECKO_API_KEY: ${{ secrets.COINGECKO_API_KEY }}
+        run: python fetch_crypto.py
+
+      - name: 5. Guardar los nuevos archivos CSV en GitHub
+        run: |
+          git config --local user.email "action@github.com"
+          git config --local user.name "GitHub Action"
+          git add data/*.csv
+          git commit -m "Actualización automática de precios cripto" || exit 0
+          git push
