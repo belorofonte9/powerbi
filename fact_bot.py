@@ -5,7 +5,7 @@ import pandas as pd
 from datetime import datetime
 
 API_KEY = os.environ.get("COINGECKO_API_KEY")
-BASE_URL = "https://coingecko.com"
+BASE_URL = "https://api.coingecko.com/api/v3/"
 HEADERS = {"accept": "application/json", "x-cg-demo-api-key": API_KEY}
 
 os.makedirs("data", exist_ok=True)
