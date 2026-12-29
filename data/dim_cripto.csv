@@ -1,21 +1,21 @@
 coin_id,simbolo,nombre,imagen_url,precio_actual,market_cap_actual,volumen_24h,cambio_24h_pct,cambio_7d_pct,ranking
-bitcoin,BTC,Bitcoin,https://coin-images.coingecko.com/coins/images/1/large/bitcoin.png?1696501400,48641.0,978873108559,23066594430,-1.98324,8.4648,1
-ethereum,ETH,Ethereum,https://coin-images.coingecko.com/coins/images/279/large/ethereum.png?1696501628,1554.65,190202192259,7385483249,-1.88756,5.0704,2
-tether,USDT,Tether,https://coin-images.coingecko.com/coins/images/325/large/Tether.png?1696501661,0.99923,169209707117,34806337437,-0.02362,-0.0054,3
-usd-coin,USDC,USDC,https://coin-images.coingecko.com/coins/images/6319/large/USDC.png?1769615602,0.999699,69223294866,11572251519,0.00207,0.0054,4
-binancecoin,BNB,BNB,https://coin-images.coingecko.com/coins/images/825/large/bnb-icon2_2x.png?1696501970,460.12,60509121841,338683806,-1.44499,4.7475,5
-ripple,XRP,XRP,https://coin-images.coingecko.com/coins/images/44/large/xrp-symbol-white-128.png?1696501442,0.765215,48779871831,1066864856,-4.11116,1.8915,6
-solana,SOL,Solana,https://coin-images.coingecko.com/coins/images/4128/large/solana.png?1718769756,59.21,35335837930,1655963501,-1.69608,3.4566,7
-figure-heloc,FIGR_HELOC,Figure Heloc,https://coin-images.coingecko.com/coins/images/68480/large/figure.png?1755863954,1.011,29157321629,31236971,,0.9049,8
-tron,TRX,TRON,https://coin-images.coingecko.com/coins/images/1094/large/photo_2026-04-13_09-59-16.png?1776048311,0.28444,27052745828,234291741,-0.69737,1.7576,9
-hyperliquid,HYPE,Hyperliquid,https://coin-images.coingecko.com/coins/images/50882/large/hyperliquid.jpg?1729431300,68.03,15985605744,491270412,-2.5732,4.4255,10
-zcash,ZEC,Zcash,https://coin-images.coingecko.com/coins/images/486/large/Brandmark-Yellow_%281%29.png?1785810558,803.3,13736955517,523692987,0.20043,30.5138,11
-leo-token,LEO,LEO Token,https://coin-images.coingecko.com/coins/images/8418/large/leo-token.png?1696508607,8.99,8265239704,1005252,0.44155,1.2414,12
-usds,USDS,USDS,https://coin-images.coingecko.com/coins/images/39926/large/usds.webp?1726666683,0.999968,7835231059,213323172,0.00167,0.007,13
-monero,XMR,Monero,https://coin-images.coingecko.com/coins/images/69/large/monero_logo.png?1696501460,392.33,7395477858,55617859,-2.1116,5.9221,14
-dogecoin,DOGE,Dogecoin,https://coin-images.coingecko.com/coins/images/5/large/dogecoin.png?1696501409,0.04693025,7377649622,345756960,-3.05165,-1.197,15
-whitebit,WBT,WhiteBIT Coin,https://coin-images.coingecko.com/coins/images/27045/large/wbt_token.png?1696526096,49.59,5874857059,89507683,-2.01176,6.2062,16
-chainlink,LINK,Chainlink,https://coin-images.coingecko.com/coins/images/877/large/Chainlink_Logo_500.png?1760023405,7.44,5792107059,130938112,-4.25705,-2.7783,17
-ethena-usde,USDE,Ethena USDe,https://coin-images.coingecko.com/coins/images/33613/large/usde.png?1733810059,0.999509,4807347795,25618247,-0.02204,0.0244,18
-cardano,ADA,Cardano,https://coin-images.coingecko.com/coins/images/975/large/cardano.png?1696502090,0.1224,4604872512,209420284,-2.14277,-2.5883,19
-dai,DAI,Dai,https://coin-images.coingecko.com/coins/images/9956/large/Badge_Dai.png?1696509996,0.999949,4277408319,186723152,-0.01533,-0.0006,20
+bitcoin,BTC,Bitcoin,https://coin-images.coingecko.com/coins/images/1/large/bitcoin.png?1696501400,47810.0,962152251775,21773238207,-1.41086,6.4308,1
+ethereum,ETH,Ethereum,https://coin-images.coingecko.com/coins/images/279/large/ethereum.png?1696501628,1526.96,186818356555,6860600349,-1.20031,4.8942,2
+tether,USDT,Tether,https://coin-images.coingecko.com/coins/images/325/large/Tether.png?1696501661,0.999239,169211229819,32894581991,-0.00048,0.0111,3
+usd-coin,USDC,USDC,https://coin-images.coingecko.com/coins/images/6319/large/USDC.png?1769615602,0.99972,69240881740,10452135621,0.00254,0.0065,4
+binancecoin,BNB,BNB,https://coin-images.coingecko.com/coins/images/825/large/bnb-icon2_2x.png?1696501970,456.76,60067832284,320296490,-0.33286,3.902,5
+ripple,XRP,XRP,https://coin-images.coingecko.com/coins/images/44/large/xrp-symbol-white-128.png?1696501442,0.745066,47495407779,945691127,-2.13743,1.4396,6
+solana,SOL,Solana,https://coin-images.coingecko.com/coins/images/4128/large/solana.png?1718769756,58.74,35055316335,1390656073,-0.633,3.843,7
+figure-heloc,FIGR_HELOC,Figure Heloc,https://coin-images.coingecko.com/coins/images/68480/large/figure.png?1755863954,1.022,29568209108,40778229,-1.47506,1.9647,8
+tron,TRX,TRON,https://coin-images.coingecko.com/coins/images/1094/large/photo_2026-04-13_09-59-16.png?1776048311,0.286456,27244491659,224511063,0.66705,2.9315,9
+hyperliquid,HYPE,Hyperliquid,https://coin-images.coingecko.com/coins/images/50882/large/hyperliquid.jpg?1729431300,63.9,15011438131,676599525,-6.27016,-0.7276,10
+zcash,ZEC,Zcash,https://coin-images.coingecko.com/coins/images/486/large/Brandmark-Yellow_%281%29.png?1785810558,843.73,14428453190,813991152,6.35896,42.7623,11
+leo-token,LEO,LEO Token,https://coin-images.coingecko.com/coins/images/8418/large/leo-token.png?1696508607,8.95,8235129512,1018548,-0.41528,1.0401,12
+usds,USDS,USDS,https://coin-images.coingecko.com/coins/images/39926/large/usds.webp?1726666683,0.999964,7840471646,147608782,-0.00147,-0.0181,13
+monero,XMR,Monero,https://coin-images.coingecko.com/coins/images/69/large/monero_logo.png?1696501460,392.7,7402576107,45699123,-0.98853,5.9002,14
+dogecoin,DOGE,Dogecoin,https://coin-images.coingecko.com/coins/images/5/large/dogecoin.png?1696501409,0.04579017,7198424005,348217871,-2.49635,-2.8415,15
+whitebit,WBT,WhiteBIT Coin,https://coin-images.coingecko.com/coins/images/27045/large/wbt_token.png?1696526096,48.82,5784031431,94359331,-1.24343,5.6206,16
+chainlink,LINK,Chainlink,https://coin-images.coingecko.com/coins/images/877/large/Chainlink_Logo_500.png?1760023405,7.36,5726217333,147887218,-0.86044,-1.3693,17
+ethena-usde,USDE,Ethena USDe,https://coin-images.coingecko.com/coins/images/33613/large/usde.png?1733810059,0.999446,4807045700,18452833,-0.00719,0.0554,18
+cardano,ADA,Cardano,https://coin-images.coingecko.com/coins/images/975/large/cardano.png?1696502090,0.121649,4576591602,253136001,-0.56127,-0.0935,19
+dai,DAI,Dai,https://coin-images.coingecko.com/coins/images/9956/large/Badge_Dai.png?1696509996,1.0,4274724472,161359802,0.0192,-0.0249,20
